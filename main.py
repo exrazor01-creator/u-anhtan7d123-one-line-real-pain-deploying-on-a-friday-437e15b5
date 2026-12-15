@@ -8,7 +8,7 @@ invite.
 """
 import os
 
-TEXT = "Deploying on Friday is just scheduling your weekend in the incident channel."
+TEXT = "Deploying on a Friday is just scheduling your weekend in the incident channel."
 LIMIT = 140
 
 
